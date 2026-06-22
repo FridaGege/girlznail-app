@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corny Horse</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>Corny Horse</h1>
+      <p>Nakrm koně kukuřicí a on ti řekne špatný vtip.</p>
+    </header>
+
+    <main>
+      <section class="scene">
+        <div class="sky"></div>
+        <div class="sun"></div>
+        <div class="cloud cloud-left"></div>
+        <div class="cloud cloud-right"></div>
+        <div class="field"></div>
+        <div class="corn-cob" id="cornCob" aria-hidden="true"></div>
+        <div class="horse">
+          <div class="neck"></div>
+          <div class="head">
+            <div class="mane"></div>
+            <div class="ear ear-left"></div>
+            <div class="ear ear-right"></div>
+            <div class="eye eye-left"></div>
+            <div class="eye eye-right"></div>
+            <div class="nostril nostril-left"></div>
+            <div class="nostril nostril-right"></div>
+            <div class="mouth"></div>
+          </div>
+          <div class="body"></div>
+          <div class="leg leg-front-left"></div>
+          <div class="leg leg-front-right"></div>
+          <div class="leg leg-back-left"></div>
+          <div class="leg leg-back-right"></div>
+          <div class="tail"></div>
+        </div>
+      </section>
+
+      <button id="jokeButton">Nakrm koně kukuřicí</button>
+      <div id="jokeBox" class="joke-box">Klikni na tlačítko a získej corny joke.</div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
